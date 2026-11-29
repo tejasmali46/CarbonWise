@@ -1,0 +1,3306 @@
+{
+  "input_features_count": 19,
+  "target_excluded": true,
+  "selected_k": 3,
+  "selection_rationale": "Selected K=3 (Silhouette = 0.0539, Inertia = 111949.1) because it captures clear lifestyle separation with high interpretability while remaining within 0.015 of the peak 3\u20135 cluster silhouette (K=3: 0.0539; overall sweep peak K=2: 0.0945).",
+  "k_evaluation": [
+    {
+      "k": 2,
+      "inertia": 116423.68,
+      "silhouette_score": 0.0945
+    },
+    {
+      "k": 3,
+      "inertia": 111949.12,
+      "silhouette_score": 0.0539
+    },
+    {
+      "k": 4,
+      "inertia": 109078.08,
+      "silhouette_score": 0.0468
+    },
+    {
+      "k": 5,
+      "inertia": 106732.29,
+      "silhouette_score": 0.047
+    },
+    {
+      "k": 6,
+      "inertia": 104906.77,
+      "silhouette_score": 0.0443
+    },
+    {
+      "k": 7,
+      "inertia": 103380.1,
+      "silhouette_score": 0.0429
+    },
+    {
+      "k": 8,
+      "inertia": 102015.86,
+      "silhouette_score": 0.0407
+    }
+  ],
+  "silhouette_score": 0.0541,
+  "test_silhouette_score": 0.0516,
+  "pca": {
+    "n_components": 2,
+    "explained_variance_ratio": {
+      "pc1": 0.0914,
+      "pc2": 0.065,
+      "total": 0.1564
+    },
+    "scatter_points": [
+      {
+        "pc1": 1.903,
+        "pc2": -0.275,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 2774.0
+      },
+      {
+        "pc1": -0.363,
+        "pc2": -1.081,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 898.0
+      },
+      {
+        "pc1": -0.854,
+        "pc2": -1.676,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1986.0
+      },
+      {
+        "pc1": -0.995,
+        "pc2": 0.924,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2711.0
+      },
+      {
+        "pc1": 2.569,
+        "pc2": -1.88,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 3056.0
+      },
+      {
+        "pc1": -0.956,
+        "pc2": 0.771,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2247.0
+      },
+      {
+        "pc1": -0.808,
+        "pc2": -0.293,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 2005.0
+      },
+      {
+        "pc1": -0.975,
+        "pc2": 0.663,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1127.0
+      },
+      {
+        "pc1": -0.915,
+        "pc2": -1.752,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1035.0
+      },
+      {
+        "pc1": -0.649,
+        "pc2": 2.335,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1646.0
+      },
+      {
+        "pc1": -1.002,
+        "pc2": 1.44,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1975.0
+      },
+      {
+        "pc1": -0.323,
+        "pc2": -0.606,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2469.0
+      },
+      {
+        "pc1": -0.766,
+        "pc2": 0.102,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1582.0
+      },
+      {
+        "pc1": -1.051,
+        "pc2": 0.835,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 2690.0
+      },
+      {
+        "pc1": -1.021,
+        "pc2": -0.067,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1634.0
+      },
+      {
+        "pc1": 0.891,
+        "pc2": -1.546,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 2910.0
+      },
+      {
+        "pc1": -0.61,
+        "pc2": -1.353,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 928.0
+      },
+      {
+        "pc1": -0.628,
+        "pc2": -1.292,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1327.0
+      },
+      {
+        "pc1": -0.931,
+        "pc2": -0.309,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 2189.0
+      },
+      {
+        "pc1": -1.091,
+        "pc2": 1.67,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1316.0
+      },
+      {
+        "pc1": -0.695,
+        "pc2": 0.538,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1180.0
+      },
+      {
+        "pc1": 0.972,
+        "pc2": -0.535,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 2746.0
+      },
+      {
+        "pc1": -0.243,
+        "pc2": 0.758,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1968.0
+      },
+      {
+        "pc1": -0.958,
+        "pc2": -0.294,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1681.0
+      },
+      {
+        "pc1": -0.977,
+        "pc2": 1.017,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1767.0
+      },
+      {
+        "pc1": 0.146,
+        "pc2": -1.633,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 915.0
+      },
+      {
+        "pc1": 1.373,
+        "pc2": 0.673,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 3127.0
+      },
+      {
+        "pc1": -0.369,
+        "pc2": 0.084,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1608.0
+      },
+      {
+        "pc1": -0.475,
+        "pc2": 0.646,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1284.0
+      },
+      {
+        "pc1": 2.649,
+        "pc2": 0.331,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 1782.0
+      },
+      {
+        "pc1": 2.16,
+        "pc2": 1.211,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 5533.0
+      },
+      {
+        "pc1": -0.742,
+        "pc2": 0.521,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 2721.0
+      },
+      {
+        "pc1": -0.949,
+        "pc2": -0.168,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1093.0
+      },
+      {
+        "pc1": -0.344,
+        "pc2": 0.46,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1313.0
+      },
+      {
+        "pc1": 0.996,
+        "pc2": 1.396,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 2966.0
+      },
+      {
+        "pc1": -0.945,
+        "pc2": 0.501,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2197.0
+      },
+      {
+        "pc1": -0.702,
+        "pc2": 0.806,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 2902.0
+      },
+      {
+        "pc1": -0.915,
+        "pc2": 0.162,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1892.0
+      },
+      {
+        "pc1": 1.039,
+        "pc2": -0.78,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 1744.0
+      },
+      {
+        "pc1": 0.683,
+        "pc2": 1.893,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 3226.0
+      },
+      {
+        "pc1": -0.455,
+        "pc2": 0.68,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 2804.0
+      },
+      {
+        "pc1": -0.364,
+        "pc2": 0.807,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1647.0
+      },
+      {
+        "pc1": 2.429,
+        "pc2": 1.518,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 3502.0
+      },
+      {
+        "pc1": 0.67,
+        "pc2": 0.293,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 2927.0
+      },
+      {
+        "pc1": -0.277,
+        "pc2": -1.111,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2220.0
+      },
+      {
+        "pc1": -0.625,
+        "pc2": 1.554,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 920.0
+      },
+      {
+        "pc1": -0.888,
+        "pc2": 0.514,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2222.0
+      },
+      {
+        "pc1": -0.826,
+        "pc2": 1.879,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 2742.0
+      },
+      {
+        "pc1": -0.986,
+        "pc2": -0.486,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1899.0
+      },
+      {
+        "pc1": -0.877,
+        "pc2": 0.21,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1863.0
+      },
+      {
+        "pc1": -0.648,
+        "pc2": -0.735,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1264.0
+      },
+      {
+        "pc1": -0.88,
+        "pc2": -0.252,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1080.0
+      },
+      {
+        "pc1": -0.433,
+        "pc2": -0.381,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 2344.0
+      },
+      {
+        "pc1": 0.756,
+        "pc2": 0.458,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 2605.0
+      },
+      {
+        "pc1": 1.125,
+        "pc2": 1.81,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 4130.0
+      },
+      {
+        "pc1": -0.95,
+        "pc2": -1.689,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 3359.0
+      },
+      {
+        "pc1": -0.869,
+        "pc2": 0.96,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1325.0
+      },
+      {
+        "pc1": 2.737,
+        "pc2": 0.958,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 4300.0
+      },
+      {
+        "pc1": 1.442,
+        "pc2": -0.509,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 4028.0
+      },
+      {
+        "pc1": -0.4,
+        "pc2": 0.041,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 3946.0
+      },
+      {
+        "pc1": -0.866,
+        "pc2": -1.611,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1722.0
+      },
+      {
+        "pc1": 1.974,
+        "pc2": -0.191,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 1858.0
+      },
+      {
+        "pc1": -0.94,
+        "pc2": 0.127,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1685.0
+      },
+      {
+        "pc1": -0.604,
+        "pc2": -0.17,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1272.0
+      },
+      {
+        "pc1": -0.272,
+        "pc2": 0.615,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2201.0
+      },
+      {
+        "pc1": -0.614,
+        "pc2": 0.983,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 3154.0
+      },
+      {
+        "pc1": -0.628,
+        "pc2": -0.599,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1817.0
+      },
+      {
+        "pc1": -0.879,
+        "pc2": -1.052,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1145.0
+      },
+      {
+        "pc1": -0.725,
+        "pc2": -1.074,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1808.0
+      },
+      {
+        "pc1": 2.815,
+        "pc2": 0.734,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 3495.0
+      },
+      {
+        "pc1": -0.921,
+        "pc2": 1.25,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2032.0
+      },
+      {
+        "pc1": 2.168,
+        "pc2": -0.093,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 3134.0
+      },
+      {
+        "pc1": -0.899,
+        "pc2": -0.145,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1333.0
+      },
+      {
+        "pc1": 2.816,
+        "pc2": -1.201,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 2768.0
+      },
+      {
+        "pc1": 2.019,
+        "pc2": -1.441,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 3436.0
+      },
+      {
+        "pc1": -0.897,
+        "pc2": -0.743,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 970.0
+      },
+      {
+        "pc1": -0.985,
+        "pc2": 0.037,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1405.0
+      },
+      {
+        "pc1": -0.31,
+        "pc2": -0.712,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2479.0
+      },
+      {
+        "pc1": 2.306,
+        "pc2": -2.057,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 2648.0
+      },
+      {
+        "pc1": -0.986,
+        "pc2": -0.855,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 3046.0
+      },
+      {
+        "pc1": -0.404,
+        "pc2": -0.314,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 3180.0
+      },
+      {
+        "pc1": -0.984,
+        "pc2": 2.163,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1843.0
+      },
+      {
+        "pc1": -0.567,
+        "pc2": 2.192,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1701.0
+      },
+      {
+        "pc1": -0.274,
+        "pc2": -0.696,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 2861.0
+      },
+      {
+        "pc1": 1.123,
+        "pc2": 0.436,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 4594.0
+      },
+      {
+        "pc1": 1.556,
+        "pc2": 1.749,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 2598.0
+      },
+      {
+        "pc1": -0.942,
+        "pc2": -2.037,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 569.0
+      },
+      {
+        "pc1": 2.128,
+        "pc2": 1.205,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 1346.0
+      },
+      {
+        "pc1": 0.37,
+        "pc2": -1.224,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2132.0
+      },
+      {
+        "pc1": -0.447,
+        "pc2": -0.696,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1868.0
+      },
+      {
+        "pc1": 1.875,
+        "pc2": 0.54,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 3367.0
+      },
+      {
+        "pc1": -0.915,
+        "pc2": -2.601,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1065.0
+      },
+      {
+        "pc1": -0.315,
+        "pc2": -0.852,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2035.0
+      },
+      {
+        "pc1": 1.749,
+        "pc2": -1.638,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 4928.0
+      },
+      {
+        "pc1": 0.304,
+        "pc2": -0.281,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 2701.0
+      },
+      {
+        "pc1": -0.805,
+        "pc2": -1.116,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2258.0
+      },
+      {
+        "pc1": -0.986,
+        "pc2": 0.495,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1957.0
+      },
+      {
+        "pc1": -0.938,
+        "pc2": -0.454,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2908.0
+      },
+      {
+        "pc1": -0.913,
+        "pc2": -1.301,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2257.0
+      },
+      {
+        "pc1": -0.931,
+        "pc2": 1.09,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1822.0
+      },
+      {
+        "pc1": -0.513,
+        "pc2": 0.243,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1753.0
+      },
+      {
+        "pc1": 2.722,
+        "pc2": -1.596,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 3579.0
+      },
+      {
+        "pc1": -0.393,
+        "pc2": -0.499,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 759.0
+      },
+      {
+        "pc1": -0.858,
+        "pc2": -0.874,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 2457.0
+      },
+      {
+        "pc1": 0.85,
+        "pc2": 1.589,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 2453.0
+      },
+      {
+        "pc1": -0.947,
+        "pc2": -0.357,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 3070.0
+      },
+      {
+        "pc1": -0.89,
+        "pc2": -0.885,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1514.0
+      },
+      {
+        "pc1": -0.547,
+        "pc2": -1.255,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1690.0
+      },
+      {
+        "pc1": -0.964,
+        "pc2": -1.183,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 2175.0
+      },
+      {
+        "pc1": -0.971,
+        "pc2": -0.97,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 2568.0
+      },
+      {
+        "pc1": -0.921,
+        "pc2": -0.907,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1059.0
+      },
+      {
+        "pc1": 2.023,
+        "pc2": 0.033,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 1741.0
+      },
+      {
+        "pc1": -0.941,
+        "pc2": 1.742,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 991.0
+      },
+      {
+        "pc1": -0.912,
+        "pc2": -0.505,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2383.0
+      },
+      {
+        "pc1": -0.655,
+        "pc2": -1.725,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 779.0
+      },
+      {
+        "pc1": -0.997,
+        "pc2": 0.493,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 2392.0
+      },
+      {
+        "pc1": -0.978,
+        "pc2": 0.762,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 2411.0
+      },
+      {
+        "pc1": -0.98,
+        "pc2": 0.898,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1841.0
+      },
+      {
+        "pc1": -0.626,
+        "pc2": -0.014,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 3275.0
+      },
+      {
+        "pc1": 0.225,
+        "pc2": -1.356,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1574.0
+      },
+      {
+        "pc1": -0.754,
+        "pc2": 0.616,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2187.0
+      },
+      {
+        "pc1": -0.498,
+        "pc2": -0.163,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1704.0
+      },
+      {
+        "pc1": -0.283,
+        "pc2": 0.408,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 3619.0
+      },
+      {
+        "pc1": -0.909,
+        "pc2": -0.284,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2007.0
+      },
+      {
+        "pc1": 2.287,
+        "pc2": 1.189,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 3939.0
+      },
+      {
+        "pc1": -0.402,
+        "pc2": -1.072,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1944.0
+      },
+      {
+        "pc1": 1.174,
+        "pc2": 1.621,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 3831.0
+      },
+      {
+        "pc1": -0.927,
+        "pc2": -0.345,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2462.0
+      },
+      {
+        "pc1": -0.325,
+        "pc2": -0.096,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1747.0
+      },
+      {
+        "pc1": -0.968,
+        "pc2": -0.899,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1686.0
+      },
+      {
+        "pc1": 1.912,
+        "pc2": 0.485,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 2057.0
+      },
+      {
+        "pc1": -0.947,
+        "pc2": -0.75,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1888.0
+      },
+      {
+        "pc1": -0.754,
+        "pc2": 1.184,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 2632.0
+      },
+      {
+        "pc1": -0.328,
+        "pc2": -2.035,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1644.0
+      },
+      {
+        "pc1": 2.845,
+        "pc2": 0.256,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 5449.0
+      },
+      {
+        "pc1": 1.145,
+        "pc2": 0.437,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 1602.0
+      },
+      {
+        "pc1": 0.387,
+        "pc2": -0.578,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2934.0
+      },
+      {
+        "pc1": 1.41,
+        "pc2": -1.33,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 2310.0
+      },
+      {
+        "pc1": 2.259,
+        "pc2": -0.589,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 2693.0
+      },
+      {
+        "pc1": 2.207,
+        "pc2": 1.025,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 5920.0
+      },
+      {
+        "pc1": -0.955,
+        "pc2": 0.04,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1710.0
+      },
+      {
+        "pc1": 2.816,
+        "pc2": 1.318,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 5462.0
+      },
+      {
+        "pc1": -0.917,
+        "pc2": 1.0,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2522.0
+      },
+      {
+        "pc1": -0.938,
+        "pc2": 0.382,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 2553.0
+      },
+      {
+        "pc1": -0.911,
+        "pc2": 0.093,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1694.0
+      },
+      {
+        "pc1": -0.949,
+        "pc2": -1.833,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 3512.0
+      },
+      {
+        "pc1": -0.656,
+        "pc2": -0.61,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 2278.0
+      },
+      {
+        "pc1": 0.94,
+        "pc2": -0.585,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 4377.0
+      },
+      {
+        "pc1": -0.897,
+        "pc2": -2.172,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1276.0
+      },
+      {
+        "pc1": -0.668,
+        "pc2": -1.355,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1834.0
+      },
+      {
+        "pc1": 1.212,
+        "pc2": 0.139,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 2698.0
+      },
+      {
+        "pc1": 1.299,
+        "pc2": 0.749,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 1193.0
+      },
+      {
+        "pc1": -0.903,
+        "pc2": -1.621,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2437.0
+      },
+      {
+        "pc1": 2.239,
+        "pc2": 0.562,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 6438.0
+      },
+      {
+        "pc1": 1.783,
+        "pc2": -1.292,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 2456.0
+      },
+      {
+        "pc1": -0.849,
+        "pc2": -1.262,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1302.0
+      },
+      {
+        "pc1": -0.938,
+        "pc2": 0.109,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2136.0
+      },
+      {
+        "pc1": -0.895,
+        "pc2": 0.743,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1242.0
+      },
+      {
+        "pc1": 0.029,
+        "pc2": 1.8,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1706.0
+      },
+      {
+        "pc1": -0.954,
+        "pc2": 0.012,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1550.0
+      },
+      {
+        "pc1": -0.97,
+        "pc2": -1.468,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 771.0
+      },
+      {
+        "pc1": 0.581,
+        "pc2": -0.31,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1950.0
+      },
+      {
+        "pc1": -0.906,
+        "pc2": 0.323,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2548.0
+      },
+      {
+        "pc1": -0.802,
+        "pc2": 0.971,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2385.0
+      },
+      {
+        "pc1": -1.049,
+        "pc2": 2.052,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1790.0
+      },
+      {
+        "pc1": -0.753,
+        "pc2": -0.11,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 2314.0
+      },
+      {
+        "pc1": -0.62,
+        "pc2": -0.512,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1782.0
+      },
+      {
+        "pc1": -0.923,
+        "pc2": -2.094,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1745.0
+      },
+      {
+        "pc1": -0.43,
+        "pc2": -0.214,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1428.0
+      },
+      {
+        "pc1": -0.775,
+        "pc2": -0.886,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 2632.0
+      },
+      {
+        "pc1": 1.077,
+        "pc2": 2.114,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 3475.0
+      },
+      {
+        "pc1": -0.759,
+        "pc2": -2.038,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 2310.0
+      },
+      {
+        "pc1": -0.608,
+        "pc2": -0.268,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1932.0
+      },
+      {
+        "pc1": -0.243,
+        "pc2": -1.849,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2760.0
+      },
+      {
+        "pc1": -0.536,
+        "pc2": 0.168,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2502.0
+      },
+      {
+        "pc1": 0.523,
+        "pc2": -0.052,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1619.0
+      },
+      {
+        "pc1": -0.938,
+        "pc2": -0.639,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1082.0
+      },
+      {
+        "pc1": -0.951,
+        "pc2": 0.734,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 2235.0
+      },
+      {
+        "pc1": 0.953,
+        "pc2": 0.729,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 1454.0
+      },
+      {
+        "pc1": 2.851,
+        "pc2": -1.717,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 3085.0
+      },
+      {
+        "pc1": -1.004,
+        "pc2": 1.692,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1322.0
+      },
+      {
+        "pc1": -1.003,
+        "pc2": 1.44,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2808.0
+      },
+      {
+        "pc1": -0.868,
+        "pc2": 0.684,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1393.0
+      },
+      {
+        "pc1": 0.115,
+        "pc2": 0.75,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1778.0
+      },
+      {
+        "pc1": -0.375,
+        "pc2": 0.368,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2457.0
+      },
+      {
+        "pc1": 2.867,
+        "pc2": 0.312,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 2683.0
+      },
+      {
+        "pc1": 0.646,
+        "pc2": -0.499,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2117.0
+      },
+      {
+        "pc1": 2.849,
+        "pc2": 0.461,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 3582.0
+      },
+      {
+        "pc1": 0.62,
+        "pc2": 0.342,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 2751.0
+      },
+      {
+        "pc1": 1.354,
+        "pc2": 0.843,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 2029.0
+      },
+      {
+        "pc1": -0.878,
+        "pc2": -1.874,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 3044.0
+      },
+      {
+        "pc1": -0.878,
+        "pc2": -0.854,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1654.0
+      },
+      {
+        "pc1": 0.584,
+        "pc2": -0.639,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2052.0
+      },
+      {
+        "pc1": -0.252,
+        "pc2": -0.247,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 984.0
+      },
+      {
+        "pc1": -0.221,
+        "pc2": 0.846,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 3758.0
+      },
+      {
+        "pc1": 1.075,
+        "pc2": -0.42,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 4087.0
+      },
+      {
+        "pc1": -0.992,
+        "pc2": 0.013,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1836.0
+      },
+      {
+        "pc1": -0.875,
+        "pc2": -1.191,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1548.0
+      },
+      {
+        "pc1": 0.485,
+        "pc2": -1.176,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1742.0
+      },
+      {
+        "pc1": 1.483,
+        "pc2": -0.575,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 2220.0
+      },
+      {
+        "pc1": -0.621,
+        "pc2": -0.505,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1871.0
+      },
+      {
+        "pc1": -0.943,
+        "pc2": -0.76,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 3475.0
+      },
+      {
+        "pc1": 2.431,
+        "pc2": -0.979,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 2665.0
+      },
+      {
+        "pc1": 2.448,
+        "pc2": 0.819,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 4281.0
+      },
+      {
+        "pc1": -0.9,
+        "pc2": 0.696,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1783.0
+      },
+      {
+        "pc1": -0.428,
+        "pc2": -0.574,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1926.0
+      },
+      {
+        "pc1": -0.32,
+        "pc2": 1.552,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1489.0
+      },
+      {
+        "pc1": -0.808,
+        "pc2": -0.236,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1377.0
+      },
+      {
+        "pc1": -0.366,
+        "pc2": -1.256,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1836.0
+      },
+      {
+        "pc1": -0.306,
+        "pc2": 0.065,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1624.0
+      },
+      {
+        "pc1": -0.902,
+        "pc2": 0.358,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1555.0
+      },
+      {
+        "pc1": -0.588,
+        "pc2": -0.58,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1688.0
+      },
+      {
+        "pc1": -0.934,
+        "pc2": -0.247,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2841.0
+      },
+      {
+        "pc1": -0.84,
+        "pc2": -1.606,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2794.0
+      },
+      {
+        "pc1": 1.824,
+        "pc2": 1.102,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 4058.0
+      },
+      {
+        "pc1": -0.656,
+        "pc2": -1.558,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 4038.0
+      },
+      {
+        "pc1": -0.984,
+        "pc2": -1.111,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1376.0
+      },
+      {
+        "pc1": -0.67,
+        "pc2": 0.161,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1537.0
+      },
+      {
+        "pc1": -0.301,
+        "pc2": 0.371,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1995.0
+      },
+      {
+        "pc1": -0.648,
+        "pc2": -1.002,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 587.0
+      },
+      {
+        "pc1": -0.959,
+        "pc2": -0.983,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 2753.0
+      },
+      {
+        "pc1": 2.935,
+        "pc2": 0.534,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 3592.0
+      },
+      {
+        "pc1": -0.367,
+        "pc2": 0.891,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2198.0
+      },
+      {
+        "pc1": -0.972,
+        "pc2": -0.277,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1845.0
+      },
+      {
+        "pc1": -0.656,
+        "pc2": 1.601,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1621.0
+      },
+      {
+        "pc1": -0.948,
+        "pc2": -0.481,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2336.0
+      },
+      {
+        "pc1": -0.717,
+        "pc2": -0.499,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 978.0
+      },
+      {
+        "pc1": -0.359,
+        "pc2": -0.609,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1731.0
+      },
+      {
+        "pc1": -0.595,
+        "pc2": 1.489,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 2019.0
+      },
+      {
+        "pc1": -0.907,
+        "pc2": 0.613,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2699.0
+      },
+      {
+        "pc1": -0.951,
+        "pc2": -1.309,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1432.0
+      },
+      {
+        "pc1": -0.621,
+        "pc2": 0.408,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1684.0
+      },
+      {
+        "pc1": 0.025,
+        "pc2": -1.976,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 3001.0
+      },
+      {
+        "pc1": -0.962,
+        "pc2": 1.067,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2135.0
+      },
+      {
+        "pc1": 0.106,
+        "pc2": -1.329,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1888.0
+      },
+      {
+        "pc1": -0.818,
+        "pc2": -0.899,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1061.0
+      },
+      {
+        "pc1": -0.793,
+        "pc2": 1.593,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 3301.0
+      },
+      {
+        "pc1": -0.804,
+        "pc2": -1.135,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 2394.0
+      },
+      {
+        "pc1": -0.317,
+        "pc2": -0.575,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1471.0
+      },
+      {
+        "pc1": -0.991,
+        "pc2": 2.1,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2614.0
+      },
+      {
+        "pc1": 0.117,
+        "pc2": 0.268,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 2699.0
+      },
+      {
+        "pc1": -0.293,
+        "pc2": -0.505,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1183.0
+      },
+      {
+        "pc1": -0.428,
+        "pc2": 0.953,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2202.0
+      },
+      {
+        "pc1": 0.786,
+        "pc2": 0.868,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 2141.0
+      },
+      {
+        "pc1": -0.88,
+        "pc2": 0.108,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1501.0
+      },
+      {
+        "pc1": -0.972,
+        "pc2": 0.075,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1600.0
+      },
+      {
+        "pc1": -0.787,
+        "pc2": 0.588,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 2711.0
+      },
+      {
+        "pc1": -0.462,
+        "pc2": -0.307,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1989.0
+      },
+      {
+        "pc1": -0.927,
+        "pc2": -0.02,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1402.0
+      },
+      {
+        "pc1": -0.961,
+        "pc2": -1.08,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 2205.0
+      },
+      {
+        "pc1": -0.31,
+        "pc2": 0.994,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1881.0
+      },
+      {
+        "pc1": 2.399,
+        "pc2": 0.473,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 5583.0
+      },
+      {
+        "pc1": -0.627,
+        "pc2": -1.814,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1943.0
+      },
+      {
+        "pc1": -0.468,
+        "pc2": 0.203,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 2115.0
+      },
+      {
+        "pc1": -0.255,
+        "pc2": -1.392,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1263.0
+      },
+      {
+        "pc1": -0.91,
+        "pc2": -1.678,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1902.0
+      },
+      {
+        "pc1": -0.401,
+        "pc2": -1.61,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2404.0
+      },
+      {
+        "pc1": 0.558,
+        "pc2": -0.328,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 3067.0
+      },
+      {
+        "pc1": -0.564,
+        "pc2": 0.338,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 3168.0
+      },
+      {
+        "pc1": -0.912,
+        "pc2": -0.551,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 956.0
+      },
+      {
+        "pc1": -0.372,
+        "pc2": 0.485,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2326.0
+      },
+      {
+        "pc1": -0.41,
+        "pc2": -0.647,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2433.0
+      },
+      {
+        "pc1": -0.887,
+        "pc2": -0.017,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1490.0
+      },
+      {
+        "pc1": -0.859,
+        "pc2": 0.379,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 3729.0
+      },
+      {
+        "pc1": -0.296,
+        "pc2": 1.976,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 2603.0
+      },
+      {
+        "pc1": -0.998,
+        "pc2": 1.373,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1098.0
+      },
+      {
+        "pc1": -1.043,
+        "pc2": 1.056,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 2106.0
+      },
+      {
+        "pc1": 1.959,
+        "pc2": -0.081,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 3583.0
+      },
+      {
+        "pc1": -0.84,
+        "pc2": -1.564,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2148.0
+      },
+      {
+        "pc1": -0.987,
+        "pc2": 1.019,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 2676.0
+      },
+      {
+        "pc1": 2.064,
+        "pc2": 0.039,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 2790.0
+      },
+      {
+        "pc1": 1.592,
+        "pc2": -0.079,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 1374.0
+      },
+      {
+        "pc1": -0.395,
+        "pc2": 0.093,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1483.0
+      },
+      {
+        "pc1": -0.984,
+        "pc2": -0.652,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1809.0
+      },
+      {
+        "pc1": -0.946,
+        "pc2": -0.315,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1178.0
+      },
+      {
+        "pc1": -0.619,
+        "pc2": 0.321,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2117.0
+      },
+      {
+        "pc1": -0.969,
+        "pc2": -0.306,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 2626.0
+      },
+      {
+        "pc1": -1.001,
+        "pc2": -0.716,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1867.0
+      },
+      {
+        "pc1": -0.531,
+        "pc2": -0.012,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2434.0
+      },
+      {
+        "pc1": 1.544,
+        "pc2": 0.207,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 3595.0
+      },
+      {
+        "pc1": 0.186,
+        "pc2": -1.462,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2751.0
+      },
+      {
+        "pc1": -0.742,
+        "pc2": 0.499,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 895.0
+      },
+      {
+        "pc1": -0.363,
+        "pc2": -0.317,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2117.0
+      },
+      {
+        "pc1": -0.873,
+        "pc2": 0.962,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1283.0
+      },
+      {
+        "pc1": 0.382,
+        "pc2": -0.286,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1234.0
+      },
+      {
+        "pc1": -0.463,
+        "pc2": -0.088,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1877.0
+      },
+      {
+        "pc1": 0.112,
+        "pc2": -1.016,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1227.0
+      },
+      {
+        "pc1": -1.127,
+        "pc2": 1.877,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 2161.0
+      },
+      {
+        "pc1": -0.512,
+        "pc2": -1.067,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1839.0
+      },
+      {
+        "pc1": -0.915,
+        "pc2": 0.188,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1622.0
+      },
+      {
+        "pc1": -0.929,
+        "pc2": -0.728,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 608.0
+      },
+      {
+        "pc1": -0.726,
+        "pc2": 0.001,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1394.0
+      },
+      {
+        "pc1": -0.94,
+        "pc2": -0.521,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2488.0
+      },
+      {
+        "pc1": -0.99,
+        "pc2": -0.579,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1115.0
+      },
+      {
+        "pc1": -0.883,
+        "pc2": -2.084,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 4071.0
+      },
+      {
+        "pc1": -0.518,
+        "pc2": 0.387,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1497.0
+      },
+      {
+        "pc1": 1.25,
+        "pc2": -1.219,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 2414.0
+      },
+      {
+        "pc1": 2.146,
+        "pc2": 0.847,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 4150.0
+      },
+      {
+        "pc1": -0.929,
+        "pc2": 0.005,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 854.0
+      },
+      {
+        "pc1": 2.087,
+        "pc2": 0.569,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 2777.0
+      },
+      {
+        "pc1": -0.647,
+        "pc2": 1.381,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1341.0
+      },
+      {
+        "pc1": -0.911,
+        "pc2": 1.479,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 4149.0
+      },
+      {
+        "pc1": 1.073,
+        "pc2": -0.43,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 4300.0
+      },
+      {
+        "pc1": 0.98,
+        "pc2": 1.324,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 2907.0
+      },
+      {
+        "pc1": -0.867,
+        "pc2": 0.142,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2125.0
+      },
+      {
+        "pc1": 0.273,
+        "pc2": -0.787,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1459.0
+      },
+      {
+        "pc1": -0.949,
+        "pc2": -0.083,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1074.0
+      },
+      {
+        "pc1": 1.25,
+        "pc2": 1.45,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 3292.0
+      },
+      {
+        "pc1": 0.607,
+        "pc2": 0.002,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 3506.0
+      },
+      {
+        "pc1": -0.834,
+        "pc2": 0.279,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1151.0
+      },
+      {
+        "pc1": 0.732,
+        "pc2": 0.847,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 2656.0
+      },
+      {
+        "pc1": -0.722,
+        "pc2": -1.681,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1568.0
+      },
+      {
+        "pc1": -0.953,
+        "pc2": -1.723,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 2226.0
+      },
+      {
+        "pc1": -1.017,
+        "pc2": -0.562,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1002.0
+      },
+      {
+        "pc1": -0.749,
+        "pc2": 0.549,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1707.0
+      },
+      {
+        "pc1": -1.029,
+        "pc2": -0.553,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1440.0
+      },
+      {
+        "pc1": 0.469,
+        "pc2": -0.738,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 2957.0
+      },
+      {
+        "pc1": -0.842,
+        "pc2": -1.359,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1161.0
+      },
+      {
+        "pc1": -0.924,
+        "pc2": -1.405,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1670.0
+      },
+      {
+        "pc1": -0.602,
+        "pc2": 0.896,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1472.0
+      },
+      {
+        "pc1": 1.25,
+        "pc2": -0.597,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 3562.0
+      },
+      {
+        "pc1": 2.571,
+        "pc2": 1.754,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 1221.0
+      },
+      {
+        "pc1": -0.703,
+        "pc2": -0.427,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1065.0
+      },
+      {
+        "pc1": -0.5,
+        "pc2": 0.646,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1579.0
+      },
+      {
+        "pc1": -0.821,
+        "pc2": -0.464,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1773.0
+      },
+      {
+        "pc1": -0.743,
+        "pc2": -0.945,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1869.0
+      },
+      {
+        "pc1": -0.536,
+        "pc2": -1.13,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1976.0
+      },
+      {
+        "pc1": -0.991,
+        "pc2": 1.124,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1820.0
+      },
+      {
+        "pc1": 2.934,
+        "pc2": 0.722,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 3938.0
+      },
+      {
+        "pc1": -0.938,
+        "pc2": -0.175,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1287.0
+      },
+      {
+        "pc1": 2.641,
+        "pc2": -0.224,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 3877.0
+      },
+      {
+        "pc1": 1.914,
+        "pc2": 0.703,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 3671.0
+      },
+      {
+        "pc1": 1.008,
+        "pc2": 0.867,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 2699.0
+      },
+      {
+        "pc1": 2.455,
+        "pc2": -0.392,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 4294.0
+      },
+      {
+        "pc1": -0.892,
+        "pc2": -1.128,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1536.0
+      },
+      {
+        "pc1": 1.988,
+        "pc2": 0.128,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 4154.0
+      },
+      {
+        "pc1": 1.555,
+        "pc2": -0.886,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 798.0
+      },
+      {
+        "pc1": 1.416,
+        "pc2": 1.258,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 1079.0
+      },
+      {
+        "pc1": -0.844,
+        "pc2": 1.69,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1131.0
+      },
+      {
+        "pc1": -0.972,
+        "pc2": 0.139,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1413.0
+      },
+      {
+        "pc1": -1.017,
+        "pc2": 1.151,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1541.0
+      },
+      {
+        "pc1": -0.844,
+        "pc2": -1.018,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2537.0
+      },
+      {
+        "pc1": 0.355,
+        "pc2": 0.834,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 3636.0
+      },
+      {
+        "pc1": 1.243,
+        "pc2": -0.837,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 2552.0
+      },
+      {
+        "pc1": -0.356,
+        "pc2": -0.628,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2163.0
+      },
+      {
+        "pc1": -0.942,
+        "pc2": -0.711,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2357.0
+      },
+      {
+        "pc1": -0.88,
+        "pc2": -1.549,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1602.0
+      },
+      {
+        "pc1": -0.81,
+        "pc2": -0.645,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2967.0
+      },
+      {
+        "pc1": -0.245,
+        "pc2": 0.113,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2145.0
+      },
+      {
+        "pc1": 0.831,
+        "pc2": 0.704,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 1555.0
+      },
+      {
+        "pc1": -0.842,
+        "pc2": -0.369,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1123.0
+      },
+      {
+        "pc1": -0.965,
+        "pc2": -0.019,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1141.0
+      },
+      {
+        "pc1": 2.035,
+        "pc2": 1.124,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 1939.0
+      },
+      {
+        "pc1": -0.747,
+        "pc2": -0.571,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1592.0
+      },
+      {
+        "pc1": -0.997,
+        "pc2": 0.532,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1356.0
+      },
+      {
+        "pc1": 2.664,
+        "pc2": -0.021,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 5111.0
+      },
+      {
+        "pc1": 0.197,
+        "pc2": 0.542,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 2262.0
+      },
+      {
+        "pc1": -0.554,
+        "pc2": -0.131,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1386.0
+      },
+      {
+        "pc1": 1.506,
+        "pc2": -0.137,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 1799.0
+      },
+      {
+        "pc1": -0.347,
+        "pc2": -1.171,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 2335.0
+      },
+      {
+        "pc1": -1.011,
+        "pc2": -0.193,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 2926.0
+      },
+      {
+        "pc1": -0.963,
+        "pc2": -0.748,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2225.0
+      },
+      {
+        "pc1": -0.9,
+        "pc2": 0.577,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 412.0
+      },
+      {
+        "pc1": -0.749,
+        "pc2": 1.97,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2978.0
+      },
+      {
+        "pc1": -1.02,
+        "pc2": 1.235,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1994.0
+      },
+      {
+        "pc1": -0.252,
+        "pc2": -1.056,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1211.0
+      },
+      {
+        "pc1": -0.496,
+        "pc2": 0.204,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1591.0
+      },
+      {
+        "pc1": 1.844,
+        "pc2": 2.391,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 4681.0
+      },
+      {
+        "pc1": -0.567,
+        "pc2": -0.028,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 964.0
+      },
+      {
+        "pc1": 2.56,
+        "pc2": 0.275,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 3190.0
+      },
+      {
+        "pc1": 1.222,
+        "pc2": 0.536,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 1674.0
+      },
+      {
+        "pc1": -0.776,
+        "pc2": 1.019,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2345.0
+      },
+      {
+        "pc1": -0.936,
+        "pc2": -0.615,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1454.0
+      },
+      {
+        "pc1": 0.857,
+        "pc2": -0.605,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 3893.0
+      },
+      {
+        "pc1": 2.332,
+        "pc2": 0.567,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 3058.0
+      },
+      {
+        "pc1": -0.762,
+        "pc2": 0.201,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1928.0
+      },
+      {
+        "pc1": 1.558,
+        "pc2": 1.212,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 1495.0
+      },
+      {
+        "pc1": -0.586,
+        "pc2": 0.782,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 3199.0
+      },
+      {
+        "pc1": -0.584,
+        "pc2": -0.072,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2109.0
+      },
+      {
+        "pc1": -0.994,
+        "pc2": 0.333,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1083.0
+      },
+      {
+        "pc1": -0.925,
+        "pc2": -0.021,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2279.0
+      },
+      {
+        "pc1": -0.88,
+        "pc2": -0.898,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1756.0
+      },
+      {
+        "pc1": -0.202,
+        "pc2": -1.192,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1877.0
+      },
+      {
+        "pc1": -0.926,
+        "pc2": -0.631,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1576.0
+      },
+      {
+        "pc1": -0.931,
+        "pc2": -0.981,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 2748.0
+      },
+      {
+        "pc1": 0.645,
+        "pc2": -0.825,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1608.0
+      },
+      {
+        "pc1": -0.728,
+        "pc2": 0.244,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1459.0
+      },
+      {
+        "pc1": -0.39,
+        "pc2": 0.405,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 2893.0
+      },
+      {
+        "pc1": -0.588,
+        "pc2": -0.328,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 3018.0
+      },
+      {
+        "pc1": -0.936,
+        "pc2": -0.359,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2974.0
+      },
+      {
+        "pc1": 2.037,
+        "pc2": 0.084,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 4203.0
+      },
+      {
+        "pc1": 0.574,
+        "pc2": 1.941,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1804.0
+      },
+      {
+        "pc1": -0.875,
+        "pc2": 1.227,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1335.0
+      },
+      {
+        "pc1": -0.962,
+        "pc2": -0.315,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2628.0
+      },
+      {
+        "pc1": -0.928,
+        "pc2": 1.316,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 2556.0
+      },
+      {
+        "pc1": -0.756,
+        "pc2": 0.156,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 791.0
+      },
+      {
+        "pc1": -0.997,
+        "pc2": 0.237,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1619.0
+      },
+      {
+        "pc1": 2.528,
+        "pc2": 0.261,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 5321.0
+      },
+      {
+        "pc1": -0.518,
+        "pc2": 1.658,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1586.0
+      },
+      {
+        "pc1": -0.969,
+        "pc2": 0.75,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1848.0
+      },
+      {
+        "pc1": 2.481,
+        "pc2": -0.553,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 3942.0
+      },
+      {
+        "pc1": -0.629,
+        "pc2": 0.276,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1160.0
+      },
+      {
+        "pc1": 0.115,
+        "pc2": 0.076,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1077.0
+      },
+      {
+        "pc1": -0.774,
+        "pc2": -0.711,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 871.0
+      },
+      {
+        "pc1": -0.705,
+        "pc2": -0.178,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1914.0
+      },
+      {
+        "pc1": -0.835,
+        "pc2": -0.144,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2747.0
+      },
+      {
+        "pc1": -1.013,
+        "pc2": -0.433,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 492.0
+      },
+      {
+        "pc1": 1.551,
+        "pc2": -0.054,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 1683.0
+      },
+      {
+        "pc1": -0.708,
+        "pc2": -1.727,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2222.0
+      },
+      {
+        "pc1": -0.979,
+        "pc2": 1.03,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1570.0
+      },
+      {
+        "pc1": 1.067,
+        "pc2": -0.337,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 1856.0
+      },
+      {
+        "pc1": 1.785,
+        "pc2": 0.833,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 4046.0
+      },
+      {
+        "pc1": -0.756,
+        "pc2": -0.505,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1617.0
+      },
+      {
+        "pc1": -0.764,
+        "pc2": -0.659,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 3080.0
+      },
+      {
+        "pc1": 0.802,
+        "pc2": -0.958,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 2521.0
+      },
+      {
+        "pc1": -0.835,
+        "pc2": -0.682,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1617.0
+      },
+      {
+        "pc1": 2.985,
+        "pc2": -1.092,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 3738.0
+      },
+      {
+        "pc1": 2.294,
+        "pc2": 0.362,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 4462.0
+      },
+      {
+        "pc1": -0.925,
+        "pc2": -0.591,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1653.0
+      },
+      {
+        "pc1": 0.731,
+        "pc2": -1.078,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 2540.0
+      },
+      {
+        "pc1": -1.009,
+        "pc2": 1.389,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 2609.0
+      },
+      {
+        "pc1": 2.248,
+        "pc2": -1.049,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 5052.0
+      },
+      {
+        "pc1": -0.817,
+        "pc2": 1.971,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1873.0
+      },
+      {
+        "pc1": 1.876,
+        "pc2": 0.216,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 2920.0
+      },
+      {
+        "pc1": -0.938,
+        "pc2": -0.329,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1280.0
+      },
+      {
+        "pc1": -0.966,
+        "pc2": 0.907,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 936.0
+      },
+      {
+        "pc1": -0.955,
+        "pc2": 0.42,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1514.0
+      },
+      {
+        "pc1": -0.72,
+        "pc2": -1.105,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1834.0
+      },
+      {
+        "pc1": -0.631,
+        "pc2": -0.685,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1941.0
+      },
+      {
+        "pc1": -0.97,
+        "pc2": -0.586,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1950.0
+      },
+      {
+        "pc1": 0.214,
+        "pc2": 0.001,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1421.0
+      },
+      {
+        "pc1": -0.686,
+        "pc2": -1.718,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 3327.0
+      },
+      {
+        "pc1": -0.86,
+        "pc2": -1.2,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1381.0
+      },
+      {
+        "pc1": 2.605,
+        "pc2": 1.67,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 7033.0
+      },
+      {
+        "pc1": 1.757,
+        "pc2": 0.396,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 3419.0
+      },
+      {
+        "pc1": -0.91,
+        "pc2": -0.646,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1927.0
+      },
+      {
+        "pc1": -0.946,
+        "pc2": -0.074,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1252.0
+      },
+      {
+        "pc1": -0.969,
+        "pc2": -0.366,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 3281.0
+      },
+      {
+        "pc1": 2.556,
+        "pc2": 0.324,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 4606.0
+      },
+      {
+        "pc1": -0.903,
+        "pc2": 0.399,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1502.0
+      },
+      {
+        "pc1": -0.842,
+        "pc2": -0.566,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 2232.0
+      },
+      {
+        "pc1": 0.481,
+        "pc2": 1.416,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1966.0
+      },
+      {
+        "pc1": -0.95,
+        "pc2": 0.196,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 2635.0
+      },
+      {
+        "pc1": 1.791,
+        "pc2": -0.34,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 3023.0
+      },
+      {
+        "pc1": -0.949,
+        "pc2": -1.024,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 3690.0
+      },
+      {
+        "pc1": -0.972,
+        "pc2": -0.556,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1480.0
+      },
+      {
+        "pc1": 1.874,
+        "pc2": -0.844,
+        "cluster_id": 2,
+        "cluster_name": "Frequent Road Travelers",
+        "carbon_emission": 3685.0
+      },
+      {
+        "pc1": -0.83,
+        "pc2": -1.302,
+        "cluster_id": 1,
+        "cluster_name": "High-Consumption Lifestyles",
+        "carbon_emission": 1252.0
+      },
+      {
+        "pc1": -0.39,
+        "pc2": 0.147,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 3778.0
+      },
+      {
+        "pc1": -0.717,
+        "pc2": -0.175,
+        "cluster_id": 0,
+        "cluster_name": "Public Transit & Active Commuters",
+        "carbon_emission": 1490.0
+      }
+    ]
+  },
+  "cluster_names": {
+    "0": "Public Transit & Active Commuters",
+    "1": "High-Consumption Lifestyles",
+    "2": "Frequent Road Travelers"
+  },
+  "cluster_descriptions": {
+    "0": "Identified from the 19 lifestyle features without using CarbonEmission (3,096 training records). 89.3% non-private travel (walk/bicycle 45.5%, public transit 43.8%).",
+    "1": "Identified from the 19 lifestyle features without using CarbonEmission (2,880 training records). 90.6% non-private travel (walk/bicycle 46.8%, public transit 43.8%).",
+    "2": "Identified from the 19 lifestyle features without using CarbonEmission (2,024 training records). Private vehicle commute (100.0% vs 32.9% dataset avg) and 6,259 km/month average travel."
+  },
+  "cluster_profiles": [
+    {
+      "cluster_id": 0,
+      "cluster_name": "Public Transit & Active Commuters",
+      "description": "Identified from the 19 lifestyle features without using CarbonEmission (3,096 training records). 89.3% non-private travel (walk/bicycle 45.5%, public transit 43.8%).",
+      "distinguishing_characteristics": [
+        "89.3% non-private travel (walk/bicycle 45.5%, public transit 43.8%)",
+        "Lower travel distance (604 km/month) and modest new-clothing rate (25.0/month)",
+        "Most common diet: pescatarian; average 2.0 recycled materials & 604 km/mo vehicle distance"
+      ],
+      "color": "#16C784",
+      "record_count": 3836,
+      "train_record_count": 3096,
+      "test_record_count": 740,
+      "population_percentage": 38.36,
+      "mean_emission": 1886.74,
+      "median_emission": 1804.0,
+      "min_emission": 369.0,
+      "max_emission": 4267.0,
+      "profile_benchmarks": {
+        "avg_distance_km": 603.5,
+        "avg_grocery_bill": 111.1,
+        "avg_new_clothes": 25.0,
+        "avg_waste_bags": 4.0,
+        "dominant_transport": "walk/bicycle",
+        "dominant_diet": "pescatarian",
+        "dominant_air_travel": "very frequently",
+        "dominant_energy_efficiency": "Sometimes"
+      }
+    },
+    {
+      "cluster_id": 1,
+      "cluster_name": "High-Consumption Lifestyles",
+      "description": "Identified from the 19 lifestyle features without using CarbonEmission (2,880 training records). 90.6% non-private travel (walk/bicycle 46.8%, public transit 43.8%).",
+      "distinguishing_characteristics": [
+        "90.6% non-private travel (walk/bicycle 46.8%, public transit 43.8%)",
+        "Higher monthly consumption (25.2 new clothes, $239 grocery, 4.1 waste bags/week)",
+        "Lower travel distance (597 km/month) and modest new-clothing rate (25.2/month)",
+        "Most common diet: vegetarian; average 2.0 recycled materials & 597 km/mo vehicle distance"
+      ],
+      "color": "#54D6E8",
+      "record_count": 3643,
+      "train_record_count": 2880,
+      "test_record_count": 763,
+      "population_percentage": 36.43,
+      "mean_emission": 2012.27,
+      "median_emission": 1938.0,
+      "min_emission": 306.0,
+      "max_emission": 4741.0,
+      "profile_benchmarks": {
+        "avg_distance_km": 596.9,
+        "avg_grocery_bill": 238.7,
+        "avg_new_clothes": 25.2,
+        "avg_waste_bags": 4.1,
+        "dominant_transport": "walk/bicycle",
+        "dominant_diet": "vegetarian",
+        "dominant_air_travel": "never",
+        "dominant_energy_efficiency": "Sometimes"
+      }
+    },
+    {
+      "cluster_id": 2,
+      "cluster_name": "Frequent Road Travelers",
+      "description": "Identified from the 19 lifestyle features without using CarbonEmission (2,024 training records). Private vehicle commute (100.0% vs 32.9% dataset avg) and 6,259 km/month average travel.",
+      "distinguishing_characteristics": [
+        "Private vehicle commute (100.0% vs 32.9% dataset avg) and 6,259 km/month average travel",
+        "Electric (20.8%) and hybrid (19.6%) private vehicle adoption",
+        "Most common diet: omnivore; average 2.0 recycled materials & 6,259 km/mo vehicle distance"
+      ],
+      "color": "#B8F36B",
+      "record_count": 2521,
+      "train_record_count": 2024,
+      "test_record_count": 497,
+      "population_percentage": 25.21,
+      "mean_emission": 3222.22,
+      "median_emission": 3143.0,
+      "min_emission": 511.0,
+      "max_emission": 8377.0,
+      "profile_benchmarks": {
+        "avg_distance_km": 6259.2,
+        "avg_grocery_bill": 175.4,
+        "avg_new_clothes": 25.3,
+        "avg_waste_bags": 4.0,
+        "dominant_transport": "private",
+        "dominant_diet": "omnivore",
+        "dominant_air_travel": "rarely",
+        "dominant_energy_efficiency": "Yes"
+      }
+    }
+  ],
+  "evaluation_note": "Unsupervised K-Means and preprocessing were fitted exclusively on the 8,000 training lifestyle features (without CarbonEmission), then applied to assign the 2,000 held-out test records. Post-hoc emission statistics describe observed group averages and reflect correlation rather than causal proof."
+}

@@ -1,0 +1,200 @@
+{
+  "class_labels": [
+    "Low Emission",
+    "Moderate Emission",
+    "High Emission"
+  ],
+  "thresholds": {
+    "low_max": 1692.0,
+    "moderate_max": 2511.0,
+    "lower_percentile": 33,
+    "upper_percentile": 67,
+    "computed_on": "training_split_only",
+    "note": "Derived solely from the 80% training split (33rd percentile = 1692.00, 67th percentile = 2511.00). These boundaries are dataset-relative categories, not scientifically certified universal carbon thresholds."
+  },
+  "selection_criterion": "Macro F1-score on independent 20% test split (tie-breaker: Accuracy)",
+  "selected_classifier": "Logistic Regression",
+  "selected_metrics": {
+    "Accuracy": 0.908,
+    "Macro_Precision": 0.9088,
+    "Macro_Recall": 0.9092,
+    "Macro_F1": 0.909,
+    "Weighted_Precision": 0.9079,
+    "Weighted_Recall": 0.908,
+    "Weighted_F1": 0.9079,
+    "Train_Time_sec": 0.8224,
+    "Predict_Time_sec": 0.1782
+  },
+  "supports_probabilities": true,
+  "classifier_comparison": [
+    {
+      "Model": "Logistic Regression",
+      "Accuracy": 0.908,
+      "Macro_Precision": 0.9088,
+      "Macro_Recall": 0.9092,
+      "Macro_F1": 0.909,
+      "Weighted_Precision": 0.9079,
+      "Weighted_Recall": 0.908,
+      "Weighted_F1": 0.9079,
+      "Train_Time_sec": 0.8224,
+      "Predict_Time_sec": 0.1782
+    },
+    {
+      "Model": "Gradient Boosting Classifier",
+      "Accuracy": 0.8405,
+      "Macro_Precision": 0.8407,
+      "Macro_Recall": 0.844,
+      "Macro_F1": 0.8418,
+      "Weighted_Precision": 0.8395,
+      "Weighted_Recall": 0.8405,
+      "Weighted_F1": 0.8394,
+      "Train_Time_sec": 19.6728,
+      "Predict_Time_sec": 0.3701
+    },
+    {
+      "Model": "Random Forest Classifier",
+      "Accuracy": 0.812,
+      "Macro_Precision": 0.8105,
+      "Macro_Recall": 0.8162,
+      "Macro_F1": 0.812,
+      "Weighted_Precision": 0.8094,
+      "Weighted_Recall": 0.812,
+      "Weighted_F1": 0.8093,
+      "Train_Time_sec": 2.2506,
+      "Predict_Time_sec": 0.2506
+    },
+    {
+      "Model": "Decision Tree Classifier",
+      "Accuracy": 0.7235,
+      "Macro_Precision": 0.7211,
+      "Macro_Recall": 0.7282,
+      "Macro_F1": 0.7237,
+      "Weighted_Precision": 0.719,
+      "Weighted_Recall": 0.7235,
+      "Weighted_F1": 0.7203,
+      "Train_Time_sec": 0.7962,
+      "Predict_Time_sec": 0.1838
+    },
+    {
+      "Model": "KNN Classifier",
+      "Accuracy": 0.6825,
+      "Macro_Precision": 0.6847,
+      "Macro_Recall": 0.6864,
+      "Macro_F1": 0.6852,
+      "Weighted_Precision": 0.6821,
+      "Weighted_Recall": 0.6825,
+      "Weighted_F1": 0.682,
+      "Train_Time_sec": 0.7976,
+      "Predict_Time_sec": 0.4063
+    }
+  ],
+  "confusion_matrix": {
+    "labels": [
+      "Low Emission",
+      "Moderate Emission",
+      "High Emission"
+    ],
+    "matrix": [
+      [
+        575,
+        47,
+        0
+      ],
+      [
+        48,
+        614,
+        46
+      ],
+      [
+        1,
+        42,
+        627
+      ]
+    ]
+  },
+  "classification_report": {
+    "Low Emission": {
+      "precision": 0.9215,
+      "recall": 0.9244,
+      "f1_score": 0.923,
+      "support": 622
+    },
+    "Moderate Emission": {
+      "precision": 0.8734,
+      "recall": 0.8672,
+      "f1_score": 0.8703,
+      "support": 708
+    },
+    "High Emission": {
+      "precision": 0.9316,
+      "recall": 0.9358,
+      "f1_score": 0.9337,
+      "support": 670
+    },
+    "accuracy": 0.908,
+    "macro avg": {
+      "precision": 0.9088,
+      "recall": 0.9092,
+      "f1_score": 0.909,
+      "support": 2000
+    },
+    "weighted avg": {
+      "precision": 0.9079,
+      "recall": 0.908,
+      "f1_score": 0.9079,
+      "support": 2000
+    }
+  },
+  "train_distribution": [
+    {
+      "category": "Low Emission",
+      "count": 2641,
+      "percentage": 33.01
+    },
+    {
+      "category": "Moderate Emission",
+      "count": 2720,
+      "percentage": 34.0
+    },
+    {
+      "category": "High Emission",
+      "count": 2639,
+      "percentage": 32.99
+    }
+  ],
+  "test_distribution": [
+    {
+      "category": "Low Emission",
+      "count": 622,
+      "percentage": 31.1
+    },
+    {
+      "category": "Moderate Emission",
+      "count": 708,
+      "percentage": 35.4
+    },
+    {
+      "category": "High Emission",
+      "count": 670,
+      "percentage": 33.5
+    }
+  ],
+  "cross_validation": {
+    "method": "Stratified 5-Fold Cross-Validation (Training Split)",
+    "model": "Logistic Regression",
+    "n_splits": 5,
+    "fold_macro_f1_scores": [
+      0.8969,
+      0.9092,
+      0.8984,
+      0.908,
+      0.9021
+    ],
+    "mean_macro_f1": 0.9029,
+    "std_macro_f1": 0.005,
+    "mean_accuracy": 0.9022,
+    "std_accuracy": 0.0051,
+    "remarks": "Across 5 stratified training folds, Logistic Regression achieved mean Macro F1 = 0.9029 (std = 0.0050) and mean Accuracy = 0.9022 (std = 0.0051)."
+  },
+  "limitation_note": "Emission categories (Low, Moderate, High) are computed independently from the 19 lifestyle features using 33rd and 67th percentile boundaries of the 80% training split. They represent relative tiers within this dataset rather than certified scientific or international standards."
+}

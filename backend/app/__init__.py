@@ -1,0 +1,1 @@
+"""CarbonWise FastAPI application package."""
