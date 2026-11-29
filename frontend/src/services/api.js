@@ -12,7 +12,7 @@ class ApiError extends Error {
 async function request(path, options = {}) {
   const url = `${API_BASE_URL}${path}`
   const controller = new AbortController()
-  const timeoutId = setTimeout(() => controller.abort(), options.timeoutMs || 15000)
+  const timeoutId = setTimeout(() => controller.abort(), options.timeoutMs || 45000)
 
   try {
     const response = await fetch(url, {
